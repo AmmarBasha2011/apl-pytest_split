@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pytest_split للغة APL
 
 مكتبة pytest_split للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pytest_split`.
